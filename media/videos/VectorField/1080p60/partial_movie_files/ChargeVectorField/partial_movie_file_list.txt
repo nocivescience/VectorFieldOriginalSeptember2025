@@ -1,0 +1,2 @@
+# This file is used internally by FFMPEG.
+file 'file:/run/media/ricardo/Storage/MathPython/Manim/VectorFieldOriginalSeptember2025/media/videos/VectorField/1080p60/partial_movie_files/ChargeVectorField/3977891868_1754310298_1839680196.mp4'
